@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="PhoneBook.AddForm" Collapsed="true">
+    <Position X="14" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAABAAEACABCBAAAACAAAICAAAAACAAIAgAAIEAAAA=</HashCode>
+      <FileName>AddForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.MainForm">
+    <Position X="7.75" Y="0.5" Width="5.5" />
+    <Members>
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="FlatNumericUpDown" Hidden="true" />
+      <Field Name="HouseNumericUpDown" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label6" Hidden="true" />
+      <Field Name="label7" Hidden="true" />
+      <Field Name="LastNameTextBox" Hidden="true" />
+      <Field Name="MainMenuStrip" Hidden="true" />
+      <Field Name="NameTextBox" Hidden="true" />
+      <Field Name="NextButton" Hidden="true" />
+      <Field Name="Number_ToolStripStatusLabel" Hidden="true" />
+      <Field Name="NumberToolStripStatusLabel" Hidden="true" />
+      <Field Name="openFileDialog1" Hidden="true" />
+      <Field Name="PatronymicTextBox" Hidden="true" />
+      <Field Name="PhoneMaskedTextBox" Hidden="true" />
+      <Field Name="PreviousButton" Hidden="true" />
+      <Field Name="Quantity_ToolStripStatusLabel" Hidden="true" />
+      <Field Name="QuantityToolStripStatusLabel" Hidden="true" />
+      <Field Name="saveFileDialog1" Hidden="true" />
+      <Field Name="statusStrip1" Hidden="true" />
+      <Field Name="StreetTextBox" Hidden="true" />
+      <Field Name="абонентToolStripMenuItem" Hidden="true" />
+      <Field Name="добавитьToolStripMenuItem" Hidden="true" />
+      <Field Name="добавитьКТекущемуToolStripMenuItem" Hidden="true" />
+      <Field Name="изменитьToolStripMenuItem" Hidden="true" />
+      <Field Name="новыйСписокToolStripMenuItem" Hidden="true" />
+      <Field Name="открытьToolStripMenuItem" Hidden="true" />
+      <Field Name="поВозрастаниюToolStripMenuItem" Hidden="true" />
+      <Field Name="поВозрастаниюДомаToolStripMenuItem2" Hidden="true" />
+      <Field Name="поВозрастаниюИмениToolStripMenuItem" Hidden="true" />
+      <Field Name="поВозрастаниюКвартирыToolStripMenuItem1" Hidden="true" />
+      <Field Name="поВозрастаниюНомераToolStripMenuItem3" Hidden="true" />
+      <Field Name="поВозрастаниюОтчестваToolStripMenuItem1" Hidden="true" />
+      <Field Name="поВозрастаниюФамилииToolStripMenuItem" Hidden="true" />
+      <Field Name="поДомуToolStripMenuItem" Hidden="true" />
+      <Field Name="поИмениToolStripMenuItem" Hidden="true" />
+      <Field Name="поискToolStripMenuItem" Hidden="true" />
+      <Field Name="поискПоАдресуToolStripMenuItem" Hidden="true" />
+      <Field Name="поискПоНомеруToolStripMenuItem" Hidden="true" />
+      <Field Name="поискПоФИОToolStripMenuItem" Hidden="true" />
+      <Field Name="поКвартиреToolStripMenuItem" Hidden="true" />
+      <Field Name="поНомеруToolStripMenuItem" Hidden="true" />
+      <Field Name="поОтчествуToolStripMenuItem" Hidden="true" />
+      <Field Name="поУбываниюToolStripMenuItem" Hidden="true" />
+      <Field Name="поУбываниюДомаToolStripMenuItem2" Hidden="true" />
+      <Field Name="поУбываниюИмениToolStripMenuItem" Hidden="true" />
+      <Field Name="поУбываниюКвартирыToolStripMenuItem" Hidden="true" />
+      <Field Name="поУбываниюНомераToolStripMenuItem3" Hidden="true" />
+      <Field Name="поУбываниюОтчестваToolStripMenuItem1" Hidden="true" />
+      <Field Name="поУбываниюФамилииToolStripMenuItem" Hidden="true" />
+      <Field Name="поУлицеToolStripMenuItem" Hidden="true" />
+      <Field Name="поФамилииToolStripMenuItem" Hidden="true" />
+      <Field Name="сортировкаToolStripMenuItem" Hidden="true" />
+      <Field Name="сохранитьToolStripMenuItem" Hidden="true" />
+      <Field Name="удалитьToolStripMenuItem" Hidden="true" />
+      <Field Name="файлToolStripMenuItem" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>HIKAgLiHCeIDCFpAETPCRAYikGMAYGZAYAAAHB0KIAE=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.CompareByLastName" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="14" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.CompareByFlat" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="14" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.CompareByName" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="15.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.CompareByPatronymic" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="14" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.CompareByHouse" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="15.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.CompareByPhone" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="15.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Note" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="14" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAgAAAEAQAAAAAAIAAAAIAIAAAAAg=</HashCode>
+      <FileName>Note.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.SearchAddressForm" Collapsed="true">
+    <Position X="14" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAIBAEQCAACBAAAACAAAICAAAAAAAAAIAAAAEAAAA=</HashCode>
+      <FileName>SearchAddressForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.SearchNameForm" Collapsed="true">
+    <Position X="15.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AoAAIBQAQCABABAAAACAAAACAAAAAAAAIIAAAAEAAAA=</HashCode>
+      <FileName>SearchNameForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.SearchPhoneForm" Collapsed="true">
+    <Position X="15.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAIBQAQCAAABAAAACCAAACAAAAAAAAAIAAAEEAAAA=</HashCode>
+      <FileName>SearchPhoneForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.Open.DeserializeBin" BaseTypeListCollapsed="true">
+    <Position X="3.75" Y="6.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\DeserializeBin.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Open.DeserializeJson" BaseTypeListCollapsed="true">
+    <Position X="6" Y="4.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\DeserializeJson.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Open.DeserializeXml" BaseTypeListCollapsed="true">
+    <Position X="6" Y="6.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\DeserializeXml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Open.OpenCreater">
+    <Position X="5.25" Y="1.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\OpenCreater.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.Open.OpenTxt" BaseTypeListCollapsed="true">
+    <Position X="3.75" Y="4.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\OpenTxt.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Save.SaveCreater">
+    <Position X="2.5" Y="1.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\SaveCreater.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PhoneBook.Save.SaveTxt" BaseTypeListCollapsed="true">
+    <Position X="9.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\SaveTxt.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Save.SerializeBin" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\SerializeBin.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Save.SerializeJson" BaseTypeListCollapsed="true">
+    <Position X="9.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\SerializeJson.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="PhoneBook.Save.SerializeXml" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\SerializeXml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Interface Name="PhoneBook.Open.IOpen">
+    <Position X="5" Y="3" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Open\IOpen.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="PhoneBook.Save.ISave">
+    <Position X="5.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Save\ISave.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="PhoneBook.AddOrEdit" Collapsed="true">
+    <Position X="15.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>MainForm1.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
